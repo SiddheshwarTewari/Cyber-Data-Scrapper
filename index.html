@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neon Krebs Feed</title>
+  <meta name="description" content="Live front-page feed from KrebsOnSecurity rendered in a neon cyberpunk UI." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="glow">NEON KREBS FEED</h1>
+    <p class="tagline">Front‑page intel from KrebsOnSecurity, piped into a cyber‑terminal.</p>
+    <nav class="actions">
+      <button id="refreshBtn" class="btn">Refresh</button>
+      <a class="btn ghost" href="https://krebsonsecurity.com/" target="_blank" rel="noopener noreferrer">Open Source Site ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="status" class="status">
+      <div class="spinner"></div>
+      <span>Booting data link…</span>
+    </section>
+
+    <section id="feed" class="feed" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <small>
+      Live view of publicly available front‑page posts from
+      <a href="https://krebsonsecurity.com/" target="_blank" rel="noopener noreferrer">KrebsOnSecurity</a>.
+      No data is stored; all parsing happens in your browser.
+    </small>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
+
